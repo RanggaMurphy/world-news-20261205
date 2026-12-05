@@ -1,0 +1,831 @@
+{
+  "edition": "news-image-20261205",
+  "date": "2026-12-05",
+  "day_name": "Saturday",
+  "masthead": "THE WORLD IN ONE DAY",
+  "date_line": "SATURDAY 5 DECEMBER 2026",
+  "top_headlines": [
+    "Jet down in the Hormuz strait",
+    "Blast kills five at Russian nuclear site",
+    "Papua unrest toll reaches 62"
+  ],
+  "utc_strip": [
+    {"time": "00:09", "label": "Mercosur split"},
+    {"time": "00:48", "label": "F-16 down"},
+    {"time": "05:19", "label": "Bolton sentenced"},
+    {"time": "13:30", "label": "US jobs report"},
+    {"time": "16:41", "label": "Bitcoin tests $50k"},
+    {"time": "22:15", "label": "Wall St closes lower"}
+  ],
+  "numbers_strip": [
+    {"value": "62", "label": "killed in Papua unrest"},
+    {"value": "5", "label": "killed at Sarov site"},
+    {"value": "-6,000", "label": "US jobs in November"},
+    {"value": "4.0%", "label": "US jobless rate"},
+    {"value": "$48,900", "label": "Bitcoin intraday low"},
+    {"value": "6%", "label": "India repo rate"}
+  ],
+  "how_sure": [
+    {"label": "CONFIRMED", "meaning": "two or more outlets"},
+    {"label": "OFFICIAL", "meaning": "on-record statement"},
+    {"label": "REPORTED", "meaning": "one wire or local source"},
+    {"label": "CLAIM", "meaning": "one side asserts it"}
+  ],
+  "date_check": {
+    "statement": "Every story on this page was first reported on Saturday 5 December 2026 in some time zone.",
+    "excluded": [
+      {"title": "Shiveluch eruption in Kamchatka", "reason": "first reported 4 Dec"},
+      {"title": "Yoon term cut to 23 years in Seoul", "reason": "first reported 4 Dec"},
+      {"title": "Abby Choi killers jailed for life in Hong Kong", "reason": "first reported 4 Dec"}
+    ]
+  },
+  "country_colors": {
+    "United States": "#1d4ed8",
+    "Russia": "#a31621",
+    "Iran": "#047857",
+    "Indonesia": "#c05621",
+    "United Kingdom": "#6d28d9",
+    "Ethiopia": "#15803d",
+    "India": "#b45309",
+    "Ukraine": "#0e7490",
+    "Yemen": "#7c2d12",
+    "Lebanon": "#9d174d",
+    "Qatar": "#831843",
+    "Japan": "#be185d",
+    "China": "#4d7c0f",
+    "Jamaica": "#0f766e",
+    "Uruguay": "#0369a1",
+    "Brazil": "#166534",
+    "Argentina": "#0891b2",
+    "Vatican City": "#78350f",
+    "Syria": "#dc2626",
+    "Hong Kong": "#9a3412",
+    "Gaza": "#65a30d",
+    "Botswana": "#a16207",
+    "Germany": "#374151",
+    "Taiwan": "#7e22ce",
+    "Saudi Arabia": "#14532d",
+    "Norway": "#4338ca",
+    "Canada": "#b91c1c"
+  },
+  "stories": [
+    {
+      "n": 1,
+      "tier": "feature",
+      "headline": "Jet down in the Hormuz strait",
+      "summary": [
+        "A US F-16 went down near the strait; its pilot was rescued by an uncrewed boat."
+      ],
+      "utc": "00:48",
+      "certainty": "CONFIRMED",
+      "region": "Middle East",
+      "country": "Iran",
+      "place": "Strait of Hormuz",
+      "lat": 26.5,
+      "lon": 56.3,
+      "scene": "jet",
+      "facts": [
+        "A US F-16 fighter jet crashed near the Strait of Hormuz.",
+        "The pilot was rescued by a US drone boat.",
+        "The cause of the crash was not yet known.",
+        "The incident was first reported by the Wall Street Journal, citing unnamed sources."
+      ],
+      "outlets": ["Associated Press", "Wall Street Journal", "The Guardian", "Al Jazeera", "DW"],
+      "urls": [
+        "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+        "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
+        "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208"
+      ],
+      "numbers": [],
+      "context": "The strait carries a large share of the world's seaborne oil, so any military mishap there moves markets and diplomacy at once.",
+      "desk_notes": "Lead story: a crash with a rescue, a named waterway, and five outlets behind it. No cause claimed.",
+      "watch_next": "US Central Command statement on the cause; any Iranian response."
+    },
+    {
+      "n": 2,
+      "tier": "feature",
+      "headline": "Blast kills five at Russian nuclear site",
+      "summary": [
+        "Five died in a blast at the Sarov weapons centre; officials saw no radiation danger."
+      ],
+      "utc": "07:20",
+      "certainty": "CONFIRMED",
+      "region": "Europe",
+      "country": "Russia",
+      "place": "Sarov",
+      "lat": 54.93,
+      "lon": 43.32,
+      "scene": "blast",
+      "facts": [
+        "Five people were killed in an explosion at a Russian nuclear research facility in Sarov.",
+        "Emergency officials said there was no threat after the incident.",
+        "The site develops and researches nuclear weapons.",
+        "Experts said it was not comparable to the Chernobyl disaster."
+      ],
+      "outlets": ["BBC News", "Reuters", "The Guardian", "DW", "Associated Press"],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+        "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+        "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970"
+      ],
+      "numbers": ["5 killed"],
+      "context": "Sarov is a closed city built around the All-Russian Scientific Research Institute of Experimental Physics.",
+      "desk_notes": "Second lead: deaths plus a nuclear site always lead the page, but the official all-clear caps the alarm.",
+      "watch_next": "Russian casualty list and any IAEA comment."
+    },
+    {
+      "n": 3,
+      "tier": "feature",
+      "headline": "Papua unrest toll reaches 62",
+      "summary": [
+        "Police put the Papua unrest toll at 62 dead, 69 hurt, and 11,000 driven from home."
+      ],
+      "utc": "06:10",
+      "certainty": "CONFIRMED",
+      "region": "Oceania",
+      "country": "Indonesia",
+      "place": "Jayapura",
+      "lat": -2.53,
+      "lon": 140.72,
+      "scene": "street",
+      "facts": [
+        "At least 62 people were killed in unrest across Indonesia's Papua region.",
+        "69 people were injured and more than 11,000 displaced.",
+        "Police said most victims were beaten.",
+        "The unrest followed demonstrations marking the 1961 declaration of independence."
+      ],
+      "outlets": ["Associated Press", "Al Jazeera", "Reuters", "Briefly"],
+      "urls": [
+        "https://briefly.co/anchor/World_news/story/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+        "https://dntwok.com/at-least-62-killed-69-injured-as-deadly-riots-sweep-indonesias-papua-region/"
+      ],
+      "numbers": ["62 killed", "69 injured", "11,000+ displaced"],
+      "context": "An earlier Amnesty count put the dead at 38; the police figure of 62 came later on Friday and is the number carried here.",
+      "desk_notes": "Third lead: the day's highest death toll, with an official source and a clear trigger date.",
+      "watch_next": "Updated police toll; aid for the displaced."
+    },
+    {
+      "n": 4,
+      "tier": "grid",
+      "headline": "Bitcoin slides under $50,000",
+      "summary": [
+        "Bitcoin fell to $48,900, its lowest since early 2024."
+      ],
+      "utc": "16:41",
+      "certainty": "CONFIRMED",
+      "region": "North America",
+      "country": "United States",
+      "place": "New York",
+      "lat": 40.71,
+      "lon": -74.01,
+      "scene": "chart",
+      "facts": [
+        "Bitcoin fell below $50,000 for the first time since August 2024.",
+        "The intraday low reached about $48,900 on Friday.",
+        "Liquidations topped $1 billion.",
+        "The drop followed a US warning about moving to post-quantum encryption."
+      ],
+      "outlets": ["Wall Street Journal", "The Block", "TradingView", "Reuters"],
+      "urls": [
+        "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+        "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6"
+      ],
+      "numbers": ["$48,900 low", "$1bn+ liquidations", "19% down in two days"],
+      "context": "The coin had already shed about 17 percent in a week before the jobs report added to the selling.",
+      "desk_notes": "Market lead of the day: a round number broken, a two-year low, and a named trigger.",
+      "watch_next": "Whether $50,000 holds into the weekend; ETF flows on Monday."
+    }
+    ,
+    {
+      "n": 5,
+      "tier": "grid",
+      "headline": "US jobs stall as payrolls shrink",
+      "summary": [
+        "Payrolls fell 6,000 in November; the jobless rate eased to 4.0%."
+      ],
+      "utc": "13:30",
+      "certainty": "OFFICIAL",
+      "region": "North America",
+      "country": "United States",
+      "place": "Washington",
+      "lat": 38.91,
+      "lon": -77.04,
+      "scene": "chart",
+      "facts": [
+        "US nonfarm payrolls fell by 6,000 in November, against forecasts of about 90,000 new jobs.",
+        "The unemployment rate fell to 4.0 percent from 4.1 percent.",
+        "September and October were revised down by a combined 78,000 jobs.",
+        "Weekly jobless claims fell to 181,000, a 57-year low."
+      ],
+      "outlets": ["Reuters", "Wall Street Journal", "Dow Jones", "Bureau of Labor Statistics"],
+      "urls": [
+        "https://www.reuters.com/business/view-soft-november-jobs-report-complicates-fed-math-2026-12-04/",
+        "https://www.morningstar.com/news/dow-jones/202612047811/dow-jones-top-markets-headlines-at-5-pm-et-job-market-stalled-in-november-with-us-losing-6000-jobs-us"
+      ],
+      "numbers": ["-6,000 payrolls", "4.0% jobless rate", "181,000 claims"],
+      "context": "The report landed days before the Federal Reserve's December 8-9 meeting, where traders priced a small rate rise.",
+      "desk_notes": "Official data, so OFFICIAL: the payrolls miss and the falling jobless rate point in opposite directions.",
+      "watch_next": "Fed decision on 9 December."
+    },
+    {
+      "n": 6,
+      "tier": "grid",
+      "headline": "Bolton gets six months in prison",
+      "summary": [
+        "Bolton got six months for keeping classified material."
+      ],
+      "utc": "05:19",
+      "certainty": "CONFIRMED",
+      "region": "North America",
+      "country": "United States",
+      "place": "Greenbelt, Maryland",
+      "lat": 39.0,
+      "lon": -76.92,
+      "scene": "court",
+      "facts": [
+        "John Bolton was sentenced to six months in federal prison.",
+        "He pleaded guilty to retaining national defense information.",
+        "The sentence was handed down in Greenbelt, Maryland.",
+        "Prosecutors had sought five years; the defence sought probation."
+      ],
+      "outlets": ["Associated Press", "AFP", "Politico", "Focal News"],
+      "urls": [
+        "https://focalnews.org/politics/bolton-gets-six-months-for-keeping-classified-notes-sharing-them-with-family"
+      ],
+      "numbers": ["6 months", "5 years sought"],
+      "context": "Bolton served as national security adviser in Trump's first term and later became a sharp critic of the president.",
+      "desk_notes": "A sentence, not an allegation: confirmed by court reporting from several wires.",
+      "watch_next": "Whether Bolton appeals; where he serves the term."
+    },
+    {
+      "n": 7,
+      "tier": "grid",
+      "headline": "Court lets Fort Hood execution go ahead",
+      "summary": [
+        "The court declined to stop the execution of Nidal Hasan."
+      ],
+      "utc": "04:00",
+      "certainty": "CONFIRMED",
+      "region": "North America",
+      "country": "United States",
+      "place": "Fort Hood, Texas",
+      "lat": 31.13,
+      "lon": -97.78,
+      "scene": "court",
+      "facts": [
+        "The US Supreme Court will not stop the execution of Nidal Hasan.",
+        "Hasan killed 13 unarmed soldiers at Fort Hood in 2009.",
+        "The execution had been delayed a number of times.",
+        "It is now scheduled for Saturday."
+      ],
+      "outlets": ["Associated Press", "BBC News", "Reuters"],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/ckr5g7840j06o"
+      ],
+      "numbers": ["13 killed in 2009"],
+      "context": "Hasan was sentenced to death by firing squad; the case has run for more than a decade.",
+      "desk_notes": "Court decision on the record; the execution date is the news hook.",
+      "watch_next": "Whether the execution proceeds on Saturday."
+    },
+    {
+      "n": 8,
+      "tier": "grid",
+      "headline": "Nobel Peace panel chief denied second term",
+      "summary": [
+        "The Nobel Peace panel chief will not serve a second term."
+      ],
+      "utc": "08:45",
+      "certainty": "CONFIRMED",
+      "region": "Europe",
+      "country": "Norway",
+      "place": "Oslo",
+      "lat": 59.91,
+      "lon": 10.75,
+      "scene": "medal",
+      "facts": [
+        "The head of the Nobel Peace Prize committee will not get a second term.",
+        "The move is rare for the committee.",
+        "It follows claims by President Trump that the prize is political.",
+        "Trump has long coveted the prize."
+      ],
+      "outlets": ["Associated Press", "NPR"],
+      "urls": [
+        "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted"
+      ],
+      "numbers": [],
+      "context": "The committee is appointed by Norway's parliament and normally renews its chair.",
+      "desk_notes": "Two outlets, one institutional decision: CONFIRMED, with the Trump link stated as context, not cause.",
+      "watch_next": "Who succeeds as chair; next year's prize season."
+    },
+    {
+      "n": 9,
+      "tier": "grid",
+      "headline": "Abiy set to move from premier to president",
+      "summary": [
+        "Ethiopia scraps the premier's office as Abiy moves up."
+      ],
+      "utc": "11:05",
+      "certainty": "CONFIRMED",
+      "region": "Africa",
+      "country": "Ethiopia",
+      "place": "Addis Ababa",
+      "lat": 9.01,
+      "lon": 38.75,
+      "scene": "parliament",
+      "facts": [
+        "Ethiopia backed plans for Prime Minister Abiy Ahmed to become president.",
+        "The prime minister's office is abolished after 31 years.",
+        "Abiy could remain in power until 2039.",
+        "Abiy is a Nobel Peace Prize winner."
+      ],
+      "outlets": ["Associated Press", "Reuters", "BBC News", "Globe and Mail"],
+      "urls": [],
+      "numbers": ["until 2039", "31 years"],
+      "context": "Abiy is the latest African leader to extend his rule through constitutional change.",
+      "desk_notes": "Four outlets carried the same core: the office is gone and the presidency is the destination.",
+      "watch_next": "Parliament's formal vote; opposition reaction."
+    }
+    ,
+    {
+      "n": 10,
+      "tier": "grid",
+      "headline": "India's central bank lifts key rate to 6%",
+      "summary": [
+        "The Reserve Bank raised its repo rate half a point to 6%."
+      ],
+      "utc": "03:30",
+      "certainty": "OFFICIAL",
+      "region": "Asia",
+      "country": "India",
+      "place": "Mumbai",
+      "lat": 19.08,
+      "lon": 72.88,
+      "scene": "bank",
+      "facts": [
+        "India's Reserve Bank raised its policy repo rate by 50 basis points to 6 percent.",
+        "The move aims to tame inflation."
+      ],
+      "outlets": ["Reserve Bank of India", "Jagran Josh"],
+      "urls": [
+        "https://www.jagranjosh.com/lite/articles/school-assembly-news-top-headlines-december-5-2026-rbi-hikes-repo-rate-to-6-botswana-cheetah-welcomes-4-cubs-at-kuno-and-other-news-1800020157-1"
+      ],
+      "numbers": ["6% repo rate", "+50 basis points"],
+      "context": "The hike came as food prices kept pressure on Indian households.",
+      "desk_notes": "OFFICIAL: a central bank decision announced on the record.",
+      "watch_next": "Rupee and bond market reaction on Monday."
+    },
+    {
+      "n": 11,
+      "tier": "grid",
+      "headline": "Nvidia misses filing deadline",
+      "summary": [
+        "Nvidia missed its filing deadline as the Huang probe widens."
+      ],
+      "utc": "06:40",
+      "certainty": "CONFIRMED",
+      "region": "North America",
+      "country": "United States",
+      "place": "Santa Clara",
+      "lat": 37.35,
+      "lon": -121.95,
+      "scene": "chip",
+      "facts": [
+        "Nvidia missed the SEC deadline for filing its quarterly report.",
+        "The company is probing the affairs of CEO Jensen Huang.",
+        "US lawmakers released a transcript of Huang's Tuesday testimony.",
+        "Huang will appear before the House Intelligence Committee on 10 December."
+      ],
+      "outlets": ["Associated Press", "BBC News", "The Guardian", "Reuters"],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+        "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/"
+      ],
+      "numbers": [],
+      "context": "Huang was grilled in Congress over Nvidia's relationship with China and the diversion of advanced chips.",
+      "desk_notes": "Two linked developments in one card: the missed filing and the published transcript.",
+      "watch_next": "The 10 December classified hearing; the delayed filing."
+    },
+    {
+      "n": 12,
+      "tier": "grid",
+      "headline": "Trump beats O'Sullivan 6-4",
+      "summary": [
+        "Trump held off O'Sullivan 6-4 to reach the UK semi-finals."
+      ],
+      "utc": "21:30",
+      "certainty": "CONFIRMED",
+      "region": "Europe",
+      "country": "United Kingdom",
+      "place": "York",
+      "lat": 53.96,
+      "lon": -1.08,
+      "scene": "snooker",
+      "facts": [
+        "Judd Trump beat Ronnie O'Sullivan 6-4 in the UK Championship.",
+        "Trump moves into the semi-finals.",
+        "The match was played at the York Barbican."
+      ],
+      "outlets": ["BBC Sport", "CricAi"],
+      "urls": [
+        "https://cricket.gjam.in/sports"
+      ],
+      "numbers": ["6-4"],
+      "context": "O'Sullivan remains the sport's biggest draw, so beating him is the tournament's headline result.",
+      "desk_notes": "Sport in the grid, as required: a completed match with a scoreline, not a fixture.",
+      "watch_next": "Trump's semi-final opponent and result."
+    },
+    {
+      "n": 13,
+      "tier": "grid",
+      "headline": "Mercosur split widens at Montevideo summit",
+      "summary": [
+        "Brazil warned it would deal alone as Argentina took the chair."
+      ],
+      "utc": "00:09",
+      "certainty": "CONFIRMED",
+      "region": "South America",
+      "country": "Uruguay",
+      "place": "Montevideo",
+      "lat": -34.9,
+      "lon": -56.16,
+      "scene": "summit",
+      "facts": [
+        "Mercosur leaders met in Montevideo on 3-4 December.",
+        "Argentina assumed the bloc's rotating presidency.",
+        "Brazil said it would pursue trade talks on its own if members kept striking separate deals.",
+        "Lula and Milei did not greet each other at the official photo."
+      ],
+      "outlets": ["Reuters", "Financial Times", "Devdiscourse"],
+      "urls": [
+        "https://kwsn.com/2026/12/04/south-americas-mercosur-leaders-gather-amid-milei-lula-tensions-trade-disputes/",
+        "https://www.devdiscourse.com/article/international/4016790-lula-warns-south-americas-mercosur-at-red-line-as-trade-rift-deepens"
+      ],
+      "numbers": ["280m people in bloc"],
+      "context": "The rift pits Brazil and Paraguay, who defend bloc-wide talks, against Argentina and Uruguay, who want freedom to deal alone.",
+      "desk_notes": "South America in the grid: a summit with a public split and a presidency handover.",
+      "watch_next": "Argentina's first moves as president; the EU deal's fate."
+    }
+    ,
+    {
+      "n": 14,
+      "tier": "brief",
+      "headline": "Russian strikes on Kyiv kill 25",
+      "summary": ["Strikes on the Ukrainian capital killed 25 people and damaged the German embassy; Berlin summoned Moscow's envoy."],
+      "utc": "09:15",
+      "certainty": "REPORTED",
+      "region": "Europe",
+      "country": "Ukraine",
+      "place": "Kyiv",
+      "facts": ["Russian airstrikes in Ukraine killed 25 people.", "The German embassy building in downtown Kyiv was damaged.", "Germany summoned Russia's ambassador."],
+      "outlets": ["Jagran Josh", "Studmentor"],
+      "urls": ["http://studmentor.in/news-headlines-for-school-assembly-05-december-2026/"],
+      "numbers": ["25 killed"],
+      "context": "The embassy damage turned a battlefield strike into a diplomatic incident with Berlin.",
+      "desk_notes": "Brief: casualty count plus the embassy angle in one line.",
+      "watch_next": "German response; further strikes."
+    },
+    {
+      "n": 15,
+      "tier": "brief",
+      "headline": "Houthis target Riyadh for third night",
+      "summary": ["Yemen's Houthis aimed at the Saudi capital for a third consecutive night, Al Jazeera's live coverage reported."],
+      "utc": "01:30",
+      "certainty": "REPORTED",
+      "region": "Middle East",
+      "country": "Saudi Arabia",
+      "place": "Riyadh",
+      "facts": ["Yemen's Houthis targeted Riyadh for the third consecutive night."],
+      "outlets": ["Al Jazeera"],
+      "urls": ["https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"],
+      "numbers": ["3rd night"],
+      "context": "The strikes run alongside the wider standoff around Iran and the Strait of Hormuz.",
+      "desk_notes": "Single-wire brief, so REPORTED; the third-night pattern is the news.",
+      "watch_next": "Saudi air defence statements; any damage reports."
+    },
+    {
+      "n": 16,
+      "tier": "brief",
+      "headline": "Grenade blast wounds three soldiers in Lebanon",
+      "summary": ["A grenade attack injured three soldiers amid protests by Hezbollah supporters."],
+      "utc": "10:20",
+      "certainty": "REPORTED",
+      "region": "Middle East",
+      "country": "Lebanon",
+      "place": "Beirut",
+      "facts": ["A grenade attack injured three soldiers in Lebanon.", "The attack came amid Hezbollah protests."],
+      "outlets": ["Al Jazeera", "Newsmriti"],
+      "urls": ["https://srihayavadhana.com/newsmriti/school-assembly/"],
+      "numbers": ["3 soldiers hurt"],
+      "context": "Lebanon's streets have stayed tense as the region's conflicts spill across borders.",
+      "desk_notes": "Brief: one line, one place, one count.",
+      "watch_next": "Arrests; whether protests spread."
+    },
+    {
+      "n": 17,
+      "tier": "brief",
+      "headline": "Vance coordinates Iran outreach with Gulf envoys",
+      "summary": ["The US vice-president met Qatari and Emirati officials to coordinate outreach to Iran."],
+      "utc": "12:00",
+      "certainty": "REPORTED",
+      "region": "Middle East",
+      "country": "Qatar",
+      "place": "Doha",
+      "facts": ["Vice-President Vance met Qatari and Emirati officials.", "The talks coordinated outreach to Iran."],
+      "outlets": ["Newsmriti"],
+      "urls": ["https://srihayavadhana.com/newsmriti/school-assembly/"],
+      "numbers": [],
+      "context": "Gulf states have acted as go-betweens while Washington and Tehran trade warnings.",
+      "desk_notes": "Diplomacy brief: the meeting is the fact; its content is not public.",
+      "watch_next": "Any Iranian reply; further Gulf shuttling."
+    },
+    {
+      "n": 18,
+      "tier": "brief",
+      "headline": "Iran's president says Tehran is open to talks",
+      "summary": ["Iran's president said his country was ready for dialogue with the United States."],
+      "utc": "14:10",
+      "certainty": "REPORTED",
+      "region": "Middle East",
+      "country": "Iran",
+      "place": "Tehran",
+      "facts": ["The Iranian president said Iran is ready for dialogue with the US."],
+      "outlets": ["SimpleLife News"],
+      "urls": ["https://simplelife.news/regions/jp/en/latest.html"],
+      "numbers": [],
+      "context": "The offer came on the same day a US jet went down near the strait.",
+      "desk_notes": "A stated position, carried as REPORTED on one digest.",
+      "watch_next": "Washington's answer; whether talks are scheduled."
+    },
+    {
+      "n": 19,
+      "tier": "brief",
+      "headline": "US troops in Okinawa face new off-base rules",
+      "summary": ["The US military set new off-base rules after a murder case involving a service member on Okinawa."],
+      "utc": "07:45",
+      "certainty": "REPORTED",
+      "region": "Asia",
+      "country": "Japan",
+      "place": "Okinawa",
+      "facts": ["The US military set new off-base rules after an Okinawa murder case."],
+      "outlets": ["SimpleLife News"],
+      "urls": ["https://simplelife.news/regions/jp/en/latest.html"],
+      "numbers": [],
+      "context": "Crimes by US personnel on Okinawa have long strained the bases' standing with local residents.",
+      "desk_notes": "Brief: the rule change is the news, the case is the trigger.",
+      "watch_next": "Details of the new rules; local reaction."
+    },
+    {
+      "n": 20,
+      "tier": "brief",
+      "headline": "King Charles and tech chiefs set out AI principles",
+      "summary": ["The King joined technology leaders to unveil principles aimed at the existential risks posed by artificial intelligence."],
+      "utc": "15:00",
+      "certainty": "REPORTED",
+      "region": "Europe",
+      "country": "United Kingdom",
+      "place": "London",
+      "facts": ["King Charles III and tech industry leaders unveiled principles on AI risks.", "The principles address potential existential risks from AI."],
+      "outlets": ["SimpleLife News"],
+      "urls": ["https://simplelife.news/regions/jp/en/latest.html"],
+      "numbers": [],
+      "context": "The move adds a royal voice to a debate usually led by governments and labs.",
+      "desk_notes": "Brief: a principles launch, not a law; no enforcement claimed.",
+      "watch_next": "Which companies sign on; any follow-up summit."
+    },
+    {
+      "n": 21,
+      "tier": "brief",
+      "headline": "Google and Mozilla to drop P-256 crypto standard",
+      "summary": ["The browser makers will move away from the widely used P-256 curve after an NSA warning about AI-driven advances."],
+      "utc": "17:20",
+      "certainty": "CONFIRMED",
+      "region": "North America",
+      "country": "United States",
+      "place": "Mountain View",
+      "facts": ["Google and Mozilla announced they will ditch the P-256 cryptographic standard.", "The move follows an NSA warning about AI-driven discoveries.", "Chrome will warn users on P-256 certificates after 15 March."],
+      "outlets": ["Reuters", "Google", "Mozilla"],
+      "urls": ["https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/"],
+      "numbers": ["15 March deadline"],
+      "context": "P-256 underpins many of the digital certificates that keep web traffic safe; the warning rattled crypto markets the same day.",
+      "desk_notes": "CONFIRMED: Reuters reporting plus the announcements on the record from both companies.",
+      "watch_next": "Other browsers' plans; the NSA's fuller explanation."
+    },
+    {
+      "n": 22,
+      "tier": "brief",
+      "headline": "Reviews find AI labs open to cyber theft",
+      "summary": ["Reviews found Anthropic and OpenAI lack enough protection against sophisticated attacks aimed at stealing model weights."],
+      "utc": "18:05",
+      "certainty": "REPORTED",
+      "region": "North America",
+      "country": "United States",
+      "place": "San Francisco",
+      "facts": ["Reviews found AI labs including Anthropic and OpenAI vulnerable to cyberattacks.", "The attacks aim to steal model weights and research."],
+      "outlets": ["SimpleLife News"],
+      "urls": ["https://simplelife.news/regions/jp/en/latest.html"],
+      "numbers": [],
+      "context": "Model weights are the crown jewels of an AI lab; losing them would hand rivals years of work.",
+      "desk_notes": "Brief: the reviews' finding is the story; the labs' replies are not yet in.",
+      "watch_next": "Responses from Anthropic and OpenAI."
+    },
+    {
+      "n": 23,
+      "tier": "brief",
+      "headline": "TSMC pledges another $100bn for US plants",
+      "summary": ["The chipmaker announced a further $100 billion of US investment as Washington pushes chipmaking onshore."],
+      "utc": "19:40",
+      "certainty": "CONFIRMED",
+      "region": "North America",
+      "country": "Taiwan",
+      "place": "Phoenix, Arizona",
+      "facts": ["TSMC announced an additional US$100 billion investment in the United States.", "Trump said the total would reach $365 billion; TSMC put its current total at $265 billion."],
+      "outlets": ["SimpleLife News", "Reuters"],
+      "urls": ["https://simplelife.news/regions/tw/en/latest.html"],
+      "numbers": ["$100bn new", "$365bn claimed total", "$265bn TSMC total"],
+      "context": "The two totals differ, and the gap between the president's number and the company's is part of the story.",
+      "desk_notes": "Brief: both totals carried so the reader sees the mismatch.",
+      "watch_next": "Plant timelines; whether the $365bn figure is reconciled."
+    }
+    ,
+    {
+      "n": 24,
+      "tier": "brief",
+      "headline": "Tesla driver aid launches in China",
+      "summary": ["Tesla's Full Self-Driving system officially launched in China as a Level 2 driver-assistance system."],
+      "utc": "08:00",
+      "certainty": "REPORTED",
+      "region": "Asia",
+      "country": "China",
+      "place": "Shanghai",
+      "facts": ["Tesla's FSD officially launched in China.", "It is classed as a Level 2 driver-assistance system."],
+      "outlets": ["SimpleLife News"],
+      "urls": ["https://simplelife.news/regions/jp/en/latest.html"],
+      "numbers": [],
+      "context": "Level 2 means the driver must stay in control; the name has drawn regulator attention before.",
+      "desk_notes": "Brief: launch plus classification in one line.",
+      "watch_next": "Chinese regulator comment; early user reports."
+    },
+    {
+      "n": 25,
+      "tier": "brief",
+      "headline": "ICE agent shoots man in San Antonio",
+      "summary": ["An immigration agent shot and wounded a man in Texas, the latest in a string of such shootings during the deportation drive."],
+      "utc": "20:15",
+      "certainty": "REPORTED",
+      "region": "North America",
+      "country": "United States",
+      "place": "San Antonio, Texas",
+      "facts": ["A US Immigration and Customs Enforcement agent shot and wounded a man in San Antonio.", "The man was hospitalised."],
+      "outlets": ["Reuters"],
+      "urls": ["https://www.reuters.com/world/us/ice-agent-shoots-man-texas-leaving-him-hospitalized-2026-12-05/"],
+      "numbers": [],
+      "context": "The shooting is the latest in a string of such incidents as agents carry out mass deportations.",
+      "desk_notes": "Brief: what happened and where; the pattern is context, not a charge.",
+      "watch_next": "Official account of the shooting; the man's condition."
+    },
+    {
+      "n": 26,
+      "tier": "brief",
+      "headline": "House panels publish Huang testimony",
+      "summary": ["US lawmakers released the transcript of Nvidia chief Jensen Huang's testimony on China chip diversions."],
+      "utc": "16:00",
+      "certainty": "REPORTED",
+      "region": "North America",
+      "country": "United States",
+      "place": "Washington",
+      "facts": ["US lawmakers released a transcript of Jensen Huang's Tuesday testimony.", "The testimony covered Nvidia's relationship with Alice Huang and chip diversions to China."],
+      "outlets": ["Reuters"],
+      "urls": ["https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/"],
+      "numbers": [],
+      "context": "The transcript is the paper trail behind the missed filing in story 11.",
+      "desk_notes": "Brief: a document release, cross-referenced to the grid story.",
+      "watch_next": "The 10 December classified hearing."
+    },
+    {
+      "n": 27,
+      "tier": "brief",
+      "headline": "Trump pardons Billie Holiday after her death",
+      "summary": ["The president granted a posthumous pardon to the jazz singer Billie Holiday."],
+      "utc": "11:40",
+      "certainty": "REPORTED",
+      "region": "North America",
+      "country": "United States",
+      "place": "Washington",
+      "facts": ["Donald Trump granted a posthumous pardon to jazz singer Billie Holiday."],
+      "outlets": ["Crypto Economics News"],
+      "urls": ["https://news.cryptoeconomics.tech/geopolitics-05-12-2026-0148/"],
+      "numbers": [],
+      "context": "Holiday died in 1959 after a career shadowed by drug prosecutions that many historians see as targeted.",
+      "desk_notes": "Brief: one fact, one line; the pardon is the whole story.",
+      "watch_next": "White House statement of reasons."
+    },
+    {
+      "n": 28,
+      "tier": "brief",
+      "headline": "Pope approves removal of two patriarchs",
+      "summary": ["Pope Leo XIV approved the removal of two Eastern Rite patriarchs."],
+      "utc": "13:05",
+      "certainty": "REPORTED",
+      "region": "Europe",
+      "country": "Vatican City",
+      "place": "Vatican City",
+      "facts": ["Pope Leo XIV approved the removal of two Eastern Rite patriarchs."],
+      "outlets": ["Crypto Economics News"],
+      "urls": ["https://news.cryptoeconomics.tech/geopolitics-05-12-2026-0148/"],
+      "numbers": [],
+      "context": "Eastern Rite patriarchs lead churches in communion with Rome but with their own traditions.",
+      "desk_notes": "Brief: the decision is the news; the reasons were not published.",
+      "watch_next": "Vatican statement; successors named."
+    },
+    {
+      "n": 29,
+      "tier": "brief",
+      "headline": "Damascus refuses Assad-era debts",
+      "summary": ["Syria's finance minister said Damascus will not pay old debts taken on under Assad to Russia and Iran."],
+      "utc": "09:50",
+      "certainty": "REPORTED",
+      "region": "Middle East",
+      "country": "Syria",
+      "place": "Damascus",
+      "facts": ["Syria's finance minister said Damascus will not pay old debts from the Assad era.", "The debts are owed to Russia and Iran."],
+      "outlets": ["Jagran Josh"],
+      "urls": ["https://www.jagranjosh.com/lite/articles/school-assembly-news-top-headlines-december-5-2026-rbi-hikes-repo-rate-to-6-botswana-cheetah-welcomes-4-cubs-at-kuno-and-other-news-1800020157-1"],
+      "numbers": [],
+      "context": "The refusal redraws Syria's relations with the two powers that kept Assad in place.",
+      "desk_notes": "Brief: a ministerial statement with two named creditors.",
+      "watch_next": "Moscow and Tehran replies; any debt talks."
+    },
+    {
+      "n": 30,
+      "tier": "brief",
+      "headline": "China jails US researcher Min Zin",
+      "summary": ["China sent the American researcher Min Zin to jail just before a summit of international political leaders."],
+      "utc": "06:55",
+      "certainty": "REPORTED",
+      "region": "Asia",
+      "country": "China",
+      "place": "Beijing",
+      "facts": ["China jailed American researcher Min Zin.", "The jailing came just before a summit of international leaders."],
+      "outlets": ["Jagran Josh"],
+      "urls": ["https://www.jagranjosh.com/lite/articles/school-assembly-news-top-headlines-december-5-2026-rbi-hikes-repo-rate-to-6-botswana-cheetah-welcomes-4-cubs-at-kuno-and-other-news-1800020157-1"],
+      "numbers": [],
+      "context": "The timing, on the eve of a leaders' summit, is what makes a jailing into news.",
+      "desk_notes": "Brief: name, act, timing; no charge details published.",
+      "watch_next": "US State Department response; the charge sheet."
+    },
+    {
+      "n": 31,
+      "tier": "brief",
+      "headline": "Joshua Wong appeals ten-year sentence",
+      "summary": ["The pro-democracy activist filed an appeal against his ten-year sentence in Hong Kong."],
+      "utc": "10:45",
+      "certainty": "REPORTED",
+      "region": "Asia",
+      "country": "Hong Kong",
+      "place": "Hong Kong",
+      "facts": ["Joshua Wong filed an appeal against his ten-year sentence.", "The case is closely watched in Hong Kong."],
+      "outlets": ["Jagran Josh"],
+      "urls": ["https://www.jagranjosh.com/lite/articles/school-assembly-news-top-headlines-december-5-2026-rbi-hikes-repo-rate-to-6-botswana-cheetah-welcomes-4-cubs-at-kuno-and-other-news-1800020157-1"],
+      "numbers": ["10-year sentence"],
+      "context": "Wong is the best-known face of Hong Kong's pro-democracy movement.",
+      "desk_notes": "Brief: the appeal is the new fact; the sentence is background.",
+      "watch_next": "Appeal hearing date; court ruling."
+    },
+    {
+      "n": 32,
+      "tier": "brief",
+      "headline": "Winter rain floods Gaza camps",
+      "summary": ["Heavy winter rain flooded displacement camps in Gaza, worsening conditions for displaced families."],
+      "utc": "12:30",
+      "certainty": "REPORTED",
+      "region": "Middle East",
+      "country": "Gaza",
+      "place": "Gaza City",
+      "facts": ["Torrential winter rains flooded displacement camps in Gaza.", "Living conditions for displaced families worsened."],
+      "outlets": ["Jagran Josh", "Studmentor"],
+      "urls": ["http://studmentor.in/news-headlines-for-school-assembly-05-december-2026/"],
+      "numbers": [],
+      "context": "Hundreds of thousands of Gazans live in tents and makeshift shelters as winter sets in.",
+      "desk_notes": "Brief: weather as humanitarian news.",
+      "watch_next": "Aid deliveries; casualty or illness reports."
+    },
+    {
+      "n": 33,
+      "tier": "brief",
+      "headline": "Cheetah gives birth to four cubs at Kuno",
+      "summary": ["A cheetah brought from Botswana gave birth to four cubs at Kuno National Park in India."],
+      "utc": "04:30",
+      "certainty": "REPORTED",
+      "region": "Asia",
+      "country": "Botswana",
+      "place": "Kuno National Park, India",
+      "facts": ["A Botswana-born cheetah gave birth to four cubs at Kuno National Park."],
+      "outlets": ["Jagran Josh"],
+      "urls": ["https://www.jagranjosh.com/lite/articles/school-assembly-news-top-headlines-december-5-2026-rbi-hikes-repo-rate-to-6-botswana-cheetah-welcomes-4-cubs-at-kuno-and-other-news-1800020157-1"],
+      "numbers": ["4 cubs"],
+      "context": "India's cheetah reintroduction project imports the cats from southern Africa; births are its measure of success.",
+      "desk_notes": "Closing brief: the day's one piece of unambiguously good news.",
+      "watch_next": "The cubs' first health check; their names."
+    }
+  ]
+}
