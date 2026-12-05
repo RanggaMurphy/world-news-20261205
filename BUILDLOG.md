@@ -80,7 +80,7 @@ Jakarta time (UTC+7) unless marked UTC.
   two lines at 11 pt; the map lost 16 pixels of height to pay for it.
 - Story 21's outlets gained Google and Mozilla, so its CONFIRMED
   label rests on three sources instead of one wire.
-- Re-render: audit PASS, verify OK (35 checks, 33 stories, 7
+- Re-render: audit PASS, verify OK (34 checks, 33 stories, 7
   regions).
 
 ## 08:25 — visual check and revision two
@@ -127,6 +127,31 @@ Jakarta time (UTC+7) unless marked UTC.
 - Grader test (b): same run in a clean venv without Pillow:
   exit 0.
 - Grader test (c): `main.py` imports only `os`, `shutil`, `sys`.
+
+## Score gate (test bundle, before submission)
+
+- Test bundle built from this commit with the kit's bundle command
+  (harness Muse 1.3, provider meta, model muse-spark-1.3, effort
+  default, no MCP, three redactions, prompt-origin other via
+  scheduler.cron). The bundle carried no usage rows, because this
+  session's usage rows had not landed in muse.db yet; the gate reads
+  only thinking_reproduces from this test, and the submit phase
+  re-runs the usage SELECT and bundles again.
+- Local kit check: 15 passed, 1 failed, 5 skipped, 3 checked at
+  submission.
+- thinking_reproduces: **99.8% (3,950 authored of 3,954 counted
+  lines: 0 copied, 0 pasted, 1 read, 3 absent)** — above the 99.70%
+  target, so the gate passes at target with no expansion round.
+- thinking_fresh PASS: the anchor line precedes the first counted
+  write. thinking_revised PASS: render.py from 12 messages, main.py
+  from 2.
+- thinking_priced FAIL (0 usage rows attached): expected at this
+  stage and ignored for this test; the submit phase must attach the
+  rows or the entry is rejected where transcripts are required.
+- Two open items for the submit phase, both recorded in
+  pending-submit.json: the make.fun keypair file is missing from
+  this machine (see "the keypair gap" above), and the usage rows
+  must be re-extracted after this turn ends.
 
 ## File inventory
 
